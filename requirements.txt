@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+ccxt
+matplotlib
+seaborn
+statsmodels
+scipy
+requests
